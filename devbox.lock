@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "act@0.2.97": {
-      "last_modified": "2026-11-11T14:42:58Z",
-      "resolved": "github:NixOS/nixpkgs/9397dcb09c9598a33509fbc0cce699bd4e6c84d5#act",
+    "act@0.2.98": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#act",
       "source": "devbox-search",
-      "version": "0.2.97",
+      "version": "0.2.98",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/lbd0i4khdlgqykl1w1r98jc5j6513hzg-act-0.2.97",
+              "path": "/nix/store/nsc9z12zqxhxsq8yhq4s4pk0g8h2mndm-act-0.2.98",
               "default": true
             }
           ],
-          "store_path": "/nix/store/lbd0i4khdlgqykl1w1r98jc5j6513hzg-act-0.2.97"
+          "store_path": "/nix/store/nsc9z12zqxhxsq8yhq4s4pk0g8h2mndm-act-0.2.98"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/5jwg5wn5gfqnbl8x24zj7zsphg1g7fiq-act-0.2.97",
+              "path": "/nix/store/izv57s6y7gfpa05ynxywbxq5cd5pqa5p-act-0.2.98",
               "default": true
             }
           ],
-          "store_path": "/nix/store/5jwg5wn5gfqnbl8x24zj7zsphg1g7fiq-act-0.2.97"
+          "store_path": "/nix/store/izv57s6y7gfpa05ynxywbxq5cd5pqa5p-act-0.2.98"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/71l1m3fcsh1y3yjiz9k89k2jfy1y4n0l-act-0.2.97",
+              "path": "/nix/store/f7r1fg7pbl57rqjxwf4gh0z23pjv6nrn-act-0.2.98",
               "default": true
             }
           ],
-          "store_path": "/nix/store/71l1m3fcsh1y3yjiz9k89k2jfy1y4n0l-act-0.2.97"
+          "store_path": "/nix/store/f7r1fg7pbl57rqjxwf4gh0z23pjv6nrn-act-0.2.98"
         }
       }
     },
