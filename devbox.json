@@ -3,7 +3,7 @@
   "name": "loglet",
   "packages": [
     "act@0.2.99",
-    "adrs@0.13.0",
+    "adrs@0.13.1",
     "docker@29.9.3",
     "git@2.56.1",
     "go@1.27.4",
